@@ -2,7 +2,8 @@
 
 ## リポジトリとは
 * バージョン管理システムで利用するデータを管理する為のデータベースのこと
-# visual Studio
+
+##  visual Studio
 ## プロジェクトを作成する
 * File>New>project
 * Visual C#を選択>Windows Forms Application・・・
